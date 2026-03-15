@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS agenda (
+    id_agenda INT AUTO_INCREMENT PRIMARY KEY,
+    fecha VARCHAR(50) NOT NULL,
+    asunto VARCHAR(255) NOT NULL,
+    actividad VARCHAR(255) NOT NULL
+);
